@@ -1,2 +1,4 @@
-# 0xp4jr-was-here-1798454247-9
 0xP4J∆R WAS HERE
+
+telegram : https://t.me/jarsgosling
+telegram : https://t.me/ambahemsker
